@@ -5,6 +5,21 @@ Aplicación móvil para gestionar eventos y actividades, construida con
 Ignacio Arancibia Arce y Joaquín Gallardo Larrere (IF206IINF, profesor
 Boris Marcelo Belmar Muñoz).
 
+## Por qué esta tecnología
+
+Elegimos **Expo con React Native y TypeScript**, la misma base que venimos
+trabajando desde las unidades anteriores de la asignatura. La razón es
+práctica: con React Native escribimos una sola base de código que se dibuja
+con vistas nativas en Android e iOS, sin mantener dos aplicaciones. Los
+módulos de Expo nos dan los periféricos del teléfono —GPS con geocercas,
+notificaciones, cámara, calendario y almacenamiento seguro— con una API
+uniforme y los permisos declarados, sin escribir código nativo por separado
+para cada sistema. TypeScript define los tipos de los eventos, los usuarios
+y las respuestas de la API, así un dato que no calza aparece como error al
+compilar y no cuando el usuario ya está usando la aplicación. Es el
+equivalente funcional de lo que la pauta pide con Ionic y Capacitor, como se
+detalla en la tabla de equivalencia del informe del examen.
+
 ## Ejecutar
 
 ```bash
@@ -86,13 +101,21 @@ La evidencia de la verificación está en `docs/evidencias/mock-api.txt`.
 
 https://github.com/neervison/EventGo
 
-Nota de esta copia en GitHub: la subida se hizo con una herramienta que
-solo acepta archivos de texto, así que las imágenes PNG no están en este
-repositorio: faltan `assets/icon.png`, `assets/mascota.png`,
-`assets/favicon.png` y las capturas de `docs/evidencias/*.png`. Esas
-imágenes van completas en el archivo .rar adjunto a la entrega del examen.
-Sin `assets/mascota.png` la aplicación no compila tal cual desde este
-repositorio; hay que copiar la carpeta `assets/` desde el .rar.
+## Evidencias
+
+![Goyo, la mascota de EventGo](assets/mascota.png)
+
+![Cerca de mí con distancias en el emulador](docs/evidencias/10-gps-cerca-de-mi.png)
+
+![Detalle con distancia](docs/evidencias/11-gps-detalle-distancia.png)
+
+![Notificación de geocerca](docs/evidencias/12-gps-geocerca.png)
+
+![Evento creado con la API andando](docs/evidencias/13-evento-creado-api.png)
+
+![Appium en verde, 2 de 2](docs/evidencias/14-appium-verde.png)
+
+El resto de las capturas está en `docs/evidencias/`.
 
 ## Pruebas verificadas
 
