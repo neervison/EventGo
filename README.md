@@ -18,6 +18,8 @@ EventGo permite descubrir, crear y asistir a eventos. Cada evento tiene título,
 
 ![Goyo, la mascota de EventGo](assets/mascota.png)
 
+**Qué se ve:** Goyo, la mascota de EventGo, un zorro con entrada de evento y pin de ubicación. Acompaña al usuario en las pantallas de la aplicación.
+
 ## ¿Por qué usamos estas tecnologías?
 
 Elegimos **Expo con React Native y TypeScript**, la misma base que venimos trabajando desde las unidades anteriores de la asignatura. La razón es práctica: con React Native escribimos una sola base de código que se dibuja con vistas nativas en Android e iOS, sin mantener dos aplicaciones. Los módulos de Expo nos dan los periféricos del teléfono —GPS con geocercas, notificaciones, cámara, calendario y almacenamiento seguro— con una API uniforme y los permisos declarados, sin escribir código nativo por separado para cada sistema. TypeScript define los tipos de los eventos, los usuarios y las respuestas de la API, así un dato que no calza aparece como error al compilar y no cuando el usuario ya está usando la aplicación. Es el equivalente funcional de lo que la pauta pide con Ionic y Capacitor, como se detalla en la tabla de equivalencia del informe del examen.
@@ -116,13 +118,23 @@ npm run e2e
 
 ![Cerca de mí con distancias en el emulador](docs/evidencias/10-gps-cerca-de-mi.png)
 
+**Qué se ve y qué prueba:** la lista «Cerca de mí» en el emulador, con los eventos ordenados por distancia y la Feria Tech 2026 a 0.0 km primero. Prueba que el GPS entrega la ubicación y la aplicación calcula la distancia a cada evento.
+
 ![Detalle del evento con su distancia](docs/evidencias/11-gps-detalle-distancia.png)
+
+**Qué se ve y qué prueba:** el detalle del Evento E2E con el texto «A 0.0 km de ti». Prueba que la distancia también se muestra dentro de cada evento, no solo en la lista.
 
 ![Notificación de geocerca al acercarse a un evento](docs/evidencias/12-gps-geocerca.png)
 
+**Qué se ve y qué prueba:** la notificación «Estás cerca de un evento» que llegó sola al teléfono. Prueba la geocerca de 500 metros: al entrar en la zona del evento, la aplicación avisa sin que el usuario la esté mirando.
+
 ![Evento creado desde la aplicación con la API andando](docs/evidencias/13-evento-creado-api.png)
 
+**Qué se ve y qué prueba:** el Taller de navidad EventGo recién creado, primero en la lista a 0.0 km. Prueba la creación real desde el formulario de la aplicación contra la API REST andando en el computador.
+
 ![Appium en verde, 2 de 2 especificaciones](docs/evidencias/14-appium-verde.png)
+
+**Qué se ve y qué prueba:** la terminal de Appium con 2 pruebas en verde. Prueba de forma automática, en el emulador real, que la aplicación muestra los eventos, permite crear uno nuevo y busca desde la pestaña Buscar.
 
 El resto de las capturas y registros está en `docs/evidencias/`.
 
