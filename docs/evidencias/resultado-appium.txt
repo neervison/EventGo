@@ -1,0 +1,433 @@
+Appium E2E - corrida nativa en verde
+Fecha: 25 de diciembre de 2026
+Emulador Android: EVU_4_7
+Comando: npm run e2e (WebdriverIO + Appium, UiAutomator2)
+
+Transcripcion del resumen final mostrado en la terminal del computador
+(fotografia guardada como 14-appium-verde.png en esta carpeta):
+
+"spec" Reporter:
+------------------------------------------------------------------
+[Android #0-0] Running: on Android
+[Android #0-0] Session ID: 018f6362-ec9e-49e5-820b-9a0ce719b8d5
+[Android #0-0]
+[Android #0-0] >> e2e\eventgo.e2e.ts
+[Android #0-0] EventGo - flujo principal
+[Android #0-0]     muestra los eventos y permite crear uno nuevo
+[Android #0-0]     busca eventos desde la pestana Buscar
+[Android #0-0] 2 passing (6m 4.5s)
+
+Spec Files:      1 passed, 1 total (100% completed) in 00:06:07
+
+2026-12-25T18:08:20.540Z INFO @wdio/local-runner: Shutting down spawned worker
+2026-12-25T18:08:20.803Z INFO @wdio/local-runner: Waiting for 0 to shut down gracefully
+2026-12-25T18:08:20.803Z INFO @wdio/local-runner: shutting down
+2026-12-25T18:08:20.803Z INFO @wdio/cli:launcher: Run onComplete hook
+2026-12-25T18:08:20.803Z INFO @wdio/appium-service: Killing entire Appium tree
+2026-12-25T18:08:20.974Z INFO @wdio/appium-service: Process and its children successfully terminated
+
+Resultado: las dos especificaciones aprobaron (2 de 2). Para llegar a esta
+corrida se corrigieron la ruta de especificaciones en e2e/wdio.conf.ts, los
+selectores de las pestanas y el estado inicial de la aplicacion en
+e2e/eventgo.e2e.ts; ademas se activo Premium demo en el emulador, porque el
+plan gratis permite 3 eventos propios y las corridas anteriores ya habian
+creado varios.
+
+------------------------------------------------------------------
+Registro de una corrida anterior en rojo (mismo dia, antes de las
+correcciones), conservado como antecedente:
+------------------------------------------------------------------
+
+Appium E2E - reintento tras volver a Inicio
+
+
+> eventgo-expo-examen@1.0.0 e2e
+> wdio run ./e2e/wdio.conf.ts
+
+2026-12-25T15:59:14.184Z INFO @wdio/cli:launcher: Run onPrepare hook
+2026-12-25T15:59:14.198Z INFO @wdio/appium-service: Will spawn Appium process: cmd /c node C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\appium\build\lib\main.js --base-path / --port 4723
+2026-12-25T15:59:15.555Z INFO @wdio/appium-service: Appium started with ID: 36024
+2026-12-25T15:59:15.555Z INFO @wdio/appium-service: Appium logs written to stdout
+
+Execution of 1 workers started at 2026-12-25T15:59:15.559Z
+
+2026-12-25T15:59:15.561Z INFO @wdio/cli:launcher: Run onWorkerStart hook
+2026-12-25T15:59:15.561Z INFO @wdio/xvfb: XvfbManager.init() called
+2026-12-25T15:59:15.561Z INFO @wdio/xvfb: Xvfb not needed on current platform
+2026-12-25T15:59:15.561Z INFO @wdio/local-runner: Start worker 0-0 with arg: run ./e2e/wdio.conf.ts
+2026-12-25T15:59:15.577Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2026-12-25T15:59:15.577Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2026-12-25T15:59:15.577Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+[0-0] 2026-12-25T15:59:16.321Z INFO @wdio/local-runner: Run worker command: run
+[0-0] RUNNING in Android(14) on Android - file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/e2e/eventgo.e2e.ts
+[0-0] 2026-12-25T15:59:16.549Z INFO webdriver: Initiate new session using the WebDriver protocol
+[0-0] 2026-12-25T15:59:16.549Z INFO @wdio/utils: Connecting to existing driver at http://127.0.0.1:4723/
+[0-0] 2026-12-25T15:59:16.555Z INFO webdriver: [POST] http://127.0.0.1:4723/session
+[0-0] 2026-12-25T15:59:18.458Z INFO webdriver: COMMAND findElement("accessibility id", "Crear evento")
+[0-0] 2026-12-25T15:59:18.458Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T15:59:18.458Z INFO webdriver: DATA { using: 'accessibility id', value: 'Crear evento' }
+[0-0] 2026-12-25T15:59:28.549Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff0000005c',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff0000005c'
+[0-0] }
+[0-0] 2026-12-25T15:59:28.554Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-01f7-ffff-ffff0000005c")
+[0-0] 2026-12-25T15:59:28.554Z INFO webdriver: [GET] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff0000005c/displayed
+[0-0] 2026-12-25T15:59:48.750Z INFO webdriver: RESULT true
+[0-0] 2026-12-25T15:59:48.751Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff0000005c")
+[0-0] 2026-12-25T15:59:48.751Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff0000005c/click
+[0-0] 2026-12-25T16:00:09.839Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:09.840Z INFO webdriver: COMMAND findElement("accessibility id", "Título del evento")
+[0-0] 2026-12-25T16:00:09.840Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:00:09.840Z INFO webdriver: DATA { using: 'accessibility id', value: 'Título del evento' }
+[0-0] 2026-12-25T16:00:09.864Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff00000076',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff00000076'
+[0-0] }
+[0-0] 2026-12-25T16:00:09.866Z INFO webdriver: COMMAND elementClear("00000000-0000-01f7-ffff-ffff00000076")
+[0-0] 2026-12-25T16:00:09.866Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000076/clear
+[0-0] 2026-12-25T16:00:09.881Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:09.881Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-01f7-ffff-ffff00000076", "Evento E2E")
+[0-0] 2026-12-25T16:00:09.881Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000076/value
+[0-0] 2026-12-25T16:00:09.881Z INFO webdriver: DATA { text: 'Evento E2E' }
+[0-0] 2026-12-25T16:00:10.388Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:10.389Z INFO webdriver: COMMAND findElement("accessibility id", "Lugar del evento")
+[0-0] 2026-12-25T16:00:10.389Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:00:10.389Z INFO webdriver: DATA { using: 'accessibility id', value: 'Lugar del evento' }
+[0-0] 2026-12-25T16:00:11.034Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff0000007e',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff0000007e'
+[0-0] }
+[0-0] 2026-12-25T16:00:11.036Z INFO webdriver: COMMAND elementClear("00000000-0000-01f7-ffff-ffff0000007e")
+[0-0] 2026-12-25T16:00:11.036Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff0000007e/clear
+[0-0] 2026-12-25T16:00:11.051Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:11.051Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-01f7-ffff-ffff0000007e", "Centro Cultural")
+[0-0] 2026-12-25T16:00:11.051Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff0000007e/value
+[0-0] 2026-12-25T16:00:11.051Z INFO webdriver: DATA { text: 'Centro Cultural' }
+[0-0] 2026-12-25T16:00:11.566Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:11.566Z INFO webdriver: COMMAND executeScript("mobile: scrollGesture", <object>)
+[0-0] 2026-12-25T16:00:11.566Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/execute/sync
+[0-0] 2026-12-25T16:00:11.566Z INFO webdriver: DATA {
+[0-0]   script: 'mobile: scrollGesture',
+[0-0]   args: [
+[0-0]     {
+[0-0]       left: 50,
+[0-0]       top: 220,
+[0-0]       width: 620,
+[0-0]       height: 900,
+[0-0]       direction: 'down',
+[0-0]       percent: 0.8
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-12-25T16:00:12.233Z INFO webdriver: RESULT false
+[0-0] 2026-12-25T16:00:12.233Z INFO webdriver: COMMAND findElement("accessibility id", "Guardar evento")
+[0-0] 2026-12-25T16:00:12.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:00:12.233Z INFO webdriver: DATA { using: 'accessibility id', value: 'Guardar evento' }
+[0-0] 2026-12-25T16:00:13.109Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff00000098',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff00000098'
+[0-0] }
+[0-0] 2026-12-25T16:00:13.110Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff00000098")
+[0-0] 2026-12-25T16:00:13.110Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000098/click
+[0-0] 2026-12-25T16:00:13.167Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:00:13.167Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().descriptionContains("Evento E2E")")
+[0-0] 2026-12-25T16:00:13.168Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:00:13.168Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Evento E2E")'
+[0-0] }
+[0-0] 2026-12-25T16:00:13.250Z INFO webdriver: RESULT {
+[0-0]   error: 'no such element',
+[0-0]   message: 'An element could not be located on the page using the given search parameters.',
+[0-0]   stacktrace: 'NoSuchElementError: An element could not be located on the page using the given search parameters.\n' +
+[0-0]     '    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:57:15)\n' +
+[0-0]     '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:75:16)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElement (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:13:12)\n' +
+[0-0]     '    at async runWithCommandTimeout.restart (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:88:28)\n' +
+[0-0]     '    at async runWithCommandTimeout (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/command-timeout.js:24:16)\n' +
+[0-0]     '    at async runCommandPromise (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:80:20)\n' +
+[0-0]     '    at async Acquisition.<anonymous> (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:359:24)\n' +
+[0-0]     '    at async Acquisition.runTask (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/asyncbox/build/lib/lock/lock.js:230:32)'
+[0-0] }
+[0-0] 2026-12-25T16:00:13.251Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().descriptionContains("Evento E2E")")
+[0-0] 2026-12-25T16:00:13.251Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:00:13.251Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Evento E2E")'
+[0-0] }
+[0-0] 2026-12-25T16:00:33.409Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff00000065',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff00000065'
+[0-0] }
+[0-0] 2026-12-25T16:00:33.410Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-01f7-ffff-ffff00000065")
+[0-0] 2026-12-25T16:00:33.410Z INFO webdriver: [GET] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000065/displayed
+[0-0] 2026-12-25T16:01:03.647Z INFO webdriver: RESULT true
+[0-0] 2026-12-25T16:01:03.647Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff00000065")
+[0-0] 2026-12-25T16:01:03.647Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000065/click
+[0-0] Error in "EventGo — flujo principal.muestra los eventos y permite crear uno nuevo"
+Error: Timeout after 119997ms in "EventGo — flujo principal muestra los eventos y permite crear uno nuevo" (WDIO attempt 1/1)
+    at Timeout.<anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1272:20)
+    at listOnTimeout (node:internal/timers:635:17)
+    at process.processTimers (node:internal/timers:571:7)
+[0-0] 2026-12-25T16:01:18.467Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:01:18.467Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:01:18.467Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+node.exe : [0-0] 2026-12-25T16:01:24.940Z WARN webdriver: Request encountered a stale element - terminating request
+En línea: 1 Carácter: 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([0-0] 2026-12-2...inating request:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[0-0] 2026-12-25T16:01:24.940Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().descriptionContains("Evento E2E")")
+[0-0] 2026-12-25T16:01:24.940Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:01:24.940Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Evento E2E")'
+[0-0] }
+[0-0] 2026-12-25T16:01:45.114Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff00000028',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff00000028'
+[0-0] }
+[0-0] 2026-12-25T16:01:45.116Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-01f7-ffff-ffff00000028")
+[0-0] 2026-12-25T16:01:45.116Z INFO webdriver: [GET] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000028/displayed
+[0-0] 2026-12-25T16:02:05.292Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff00000065',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff00000065'
+[0-0] }
+[0-0] 2026-12-25T16:02:05.293Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff00000065")
+[0-0] 2026-12-25T16:02:05.293Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000065/click
+[0-0] 2026-12-25T16:02:35.713Z INFO webdriver: RESULT true
+[0-0] 2026-12-25T16:02:35.714Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff00000028")
+[0-0] 2026-12-25T16:02:35.714Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff00000028/click
+[0-0] 2026-12-25T16:02:56.868Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:02:56.869Z INFO webdriver: COMMAND findElement("accessibility id", "Asistiré")
+[0-0] 2026-12-25T16:02:56.869Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:02:56.869Z INFO webdriver: DATA { using: 'accessibility id', value: 'Asistiré' }
+[0-0] 2026-12-25T16:03:07.906Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] 2026-12-25T16:03:07.906Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:07.906Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:03:07.906Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:07.929Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-01f7-ffff-ffff000000f6',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-01f7-ffff-ffff000000f6'
+[0-0] }
+[0-0] 2026-12-25T16:03:07.931Z INFO webdriver: COMMAND elementClick("00000000-0000-01f7-ffff-ffff000000f6")
+[0-0] 2026-12-25T16:03:07.931Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-01f7-ffff-ffff000000f6/click
+[0-0] 2026-12-25T16:03:07.957Z INFO webdriver: RESULT {
+[0-0]   error: 'no such element',
+[0-0]   message: 'An element could not be located on the page using the given search parameters.',
+[0-0]   stacktrace: 'NoSuchElementError: An element could not be located on the page using the given search parameters.\n' +
+[0-0]     '    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:57:15)\n' +
+[0-0]     '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:75:16)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElement (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:13:12)\n' +
+[0-0]     '    at async runWithCommandTimeout.restart (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:88:28)\n' +
+[0-0]     '    at async runWithCommandTimeout (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/command-timeout.js:24:16)\n' +
+[0-0]     '    at async runCommandPromise (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:80:20)\n' +
+[0-0]     '    at async Acquisition.<anonymous> (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:359:24)\n' +
+[0-0]     '    at async Acquisition.runTask (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/asyncbox/build/lib/lock/lock.js:230:32)'
+[0-0] }
+[0-0] 2026-12-25T16:03:07.959Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:07.959Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:07.959Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:08.002Z INFO webdriver: RESULT null
+[0-0] 2026-12-25T16:03:08.003Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().textContains("Asistirás")")
+[0-0] 2026-12-25T16:03:08.003Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:03:08.003Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().textContains("Asistirás")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.621Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.625Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.625Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.625Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.638Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-0254-ffff-ffff00000123',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0254-ffff-ffff00000123'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.640Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0254-ffff-ffff00000123")
+[0-0] 2026-12-25T16:03:09.640Z INFO webdriver: [GET] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-0254-ffff-ffff00000123/displayed
+[0-0] 2026-12-25T16:03:09.655Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.672Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.673Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.673Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.673Z INFO webdriver: RESULT true
+[0-0] 2026-12-25T16:03:09.675Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().textContains("Aceptar")")
+[0-0] 2026-12-25T16:03:09.675Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:03:09.675Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().textContains("Aceptar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.698Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.704Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.704Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.704Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.720Z INFO webdriver: RESULT {
+[0-0]   error: 'no such element',
+[0-0]   message: 'An element could not be located on the page using the given search parameters.',
+[0-0]   stacktrace: 'NoSuchElementError: An element could not be located on the page using the given search parameters.\n' +
+[0-0]     '    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:57:15)\n' +
+[0-0]     '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:75:16)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElement (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:13:12)\n' +
+[0-0]     '    at async runWithCommandTimeout.restart (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:88:28)\n' +
+[0-0]     '    at async runWithCommandTimeout (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/command-timeout.js:24:16)\n' +
+[0-0]     '    at async runCommandPromise (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:80:20)\n' +
+[0-0]     '    at async Acquisition.<anonymous> (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:359:24)\n' +
+[0-0]     '    at async Acquisition.runTask (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/asyncbox/build/lib/lock/lock.js:230:32)'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.721Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().textContains("Aceptar")")
+[0-0] 2026-12-25T16:03:09.721Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:03:09.721Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().textContains("Aceptar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.739Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.751Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.751Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.751Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.758Z INFO webdriver: RESULT {
+[0-0]   error: 'no such element',
+[0-0]   message: 'An element could not be located on the page using the given search parameters.',
+[0-0]   stacktrace: 'NoSuchElementError: An element could not be located on the page using the given search parameters.\n' +
+[0-0]     '    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:57:15)\n' +
+[0-0]     '    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:75:16)\n' +
+[0-0]     '    at async AndroidUiautomator2Driver.findElement (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/commands/find.js:13:12)\n' +
+[0-0]     '    at async runWithCommandTimeout.restart (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:88:28)\n' +
+[0-0]     '    at async runWithCommandTimeout (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/command-timeout.js:24:16)\n' +
+[0-0]     '    at async runCommandPromise (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:80:20)\n' +
+[0-0]     '    at async Acquisition.<anonymous> (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:359:24)\n' +
+[0-0]     '    at async Acquisition.runTask (file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/node_modules/asyncbox/build/lib/lock/lock.js:230:32)'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.759Z INFO webdriver: COMMAND findElement("-android uiautomator", "new UiSelector().textContains("OK")")
+[0-0] 2026-12-25T16:03:09.759Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element
+[0-0] 2026-12-25T16:03:09.759Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().textContains("OK")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.780Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.782Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.782Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.782Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.800Z INFO webdriver: RESULT {
+[0-0]   ELEMENT: '00000000-0000-0254-ffff-ffff00000135',
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0254-ffff-ffff00000135'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.801Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0254-ffff-ffff00000135")
+[0-0] 2026-12-25T16:03:09.801Z INFO webdriver: [GET] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-0254-ffff-ffff00000135/displayed
+[0-0] 2026-12-25T16:03:09.817Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.818Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.818Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.818Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:09.834Z INFO webdriver: RESULT true
+[0-0] 2026-12-25T16:03:09.834Z INFO webdriver: COMMAND elementClick("00000000-0000-0254-ffff-ffff00000135")
+[0-0] 2026-12-25T16:03:09.834Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-0254-ffff-ffff00000135/click
+[0-0] 2026-12-25T16:03:09.853Z INFO webdriver: RESULT []
+[0-0] 2026-12-25T16:03:09.861Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().descriptionContains("Buscar")")
+[0-0] 2026-12-25T16:03:09.861Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:09.861Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] Error in "EventGo — flujo principal.busca eventos desde la pestaña Buscar"
+Error: Can't call click on element with selector "android=new UiSelector().descriptionContains("Buscar")" because element wasn't found
+    at implicitWait (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:789:25)
+    at async <anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:835:14)
+    at async Element.elementErrorHandlerCallbackFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:10808:30)
+    at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+    at async elementClick (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:8192:12)
+    at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+    at async Element.elementErrorHandlerCallbackFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:10780:24)
+    at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+    at async Context.<anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\e2e\eventgo.e2e.ts:56:5)
+    at async Context.executeAsync (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1265:20)
+[0-0] 2026-12-25T16:03:17.993Z INFO webdriver: COMMAND deleteSession()
+[0-0] 2026-12-25T16:03:17.993Z INFO webdriver: [DELETE] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d
+[0-0] 2026-12-25T16:03:18.066Z WARN webdriver: WebDriverError: Could not proxy command to the remote server. Original error: socket hang up when running "element/00000000-0000-0254-ffff-ffff00000135/click" with method "POST"
+[0-0] 2026-12-25T16:03:18.066Z INFO webdriver: Retrying 1/3
+[0-0] 2026-12-25T16:03:18.066Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/element/00000000-0000-0254-ffff-ffff00000135/click
+[0-0] 2026-12-25T16:03:18.067Z WARN webdriver: WebDriverError: 'POST /elements' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details when running "elements" with method "POST"
+[0-0] 2026-12-25T16:03:18.067Z INFO webdriver: Retrying 1/3
+[0-0] 2026-12-25T16:03:18.067Z INFO webdriver: [POST] http://127.0.0.1:4723/session/78ed5f58-8cc6-4106-8ea4-a0afa1510e1d/elements
+[0-0] 2026-12-25T16:03:18.067Z INFO webdriver: DATA {
+[0-0]   using: '-android uiautomator',
+[0-0]   value: 'new UiSelector().descriptionContains("Buscar")'
+[0-0] }
+[0-0] 2026-12-25T16:03:18.245Z INFO webdriver: RESULT null
+[0-0] FAILED in Android(14) on Android - file:///C:/Users/Neervison/Downloads/Proyecto%20EventGo%20con%20Appium%20corregido/EventGo/e2e/eventgo.e2e.ts
+2026-12-25T16:03:18.368Z INFO @wdio/cli:launcher: Run onWorkerEnd hook
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[Android #0-0] Running: on Android
+[Android #0-0] Session ID: 78ed5f58-8cc6-4106-8ea4-a0afa1510e1d
+[Android #0-0]
+[Android #0-0] » e2e\eventgo.e2e.ts
+[Android #0-0] EventGo — flujo principal
+[Android #0-0]    ✖ muestra los eventos y permite crear uno nuevo
+[Android #0-0]    ✖ busca eventos desde la pestaña Buscar
+[Android #0-0]
+[Android #0-0] 2 failing (3m 59.7s)
+[Android #0-0]
+[Android #0-0] 1) EventGo — flujo principal muestra los eventos y permite crear uno nuevo
+[Android #0-0] Timeout after 119997ms in "EventGo — flujo principal muestra los eventos y permite crear uno nuevo" (WDIO attempt 1/1)
+[Android #0-0] Error: Timeout after 119997ms in "EventGo — flujo principal muestra los eventos y permite crear uno nuevo" (WDIO attempt 1/1)
+[Android #0-0]     at Timeout.<anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1272:20)
+[Android #0-0]     at listOnTimeout (node:internal/timers:635:17)
+[Android #0-0]     at process.processTimers (node:internal/timers:571:7)
+[Android #0-0]
+[Android #0-0] 2) EventGo — flujo principal busca eventos desde la pestaña Buscar
+[Android #0-0] Can't call click on element with selector "android=new UiSelector().descriptionContains("Buscar")" because element wasn't found
+[Android #0-0] Error: Can't call click on element with selector "android=new UiSelector().descriptionContains("Buscar")" because element wasn't found
+[Android #0-0]     at implicitWait (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:789:25)
+[Android #0-0]     at async <anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:835:14)
+[Android #0-0]     at async Element.elementErrorHandlerCallbackFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:10808:30)
+[Android #0-0]     at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+[Android #0-0]     at async elementClick (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:8192:12)
+[Android #0-0]     at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+[Android #0-0]     at async Element.elementErrorHandlerCallbackFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\webdriverio\build\node.js:10780:24)
+[Android #0-0]     at async Element.wrapCommandFn (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1134:23)
+[Android #0-0]     at async Context.<anonymous> (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\e2e\eventgo.e2e.ts:56:5)
+[Android #0-0]     at async Context.executeAsync (C:\Users\Neervison\Downloads\Proyecto EventGo con Appium corregido\EventGo\node_modules\@wdio\utils\build\index.js:1265:20)
+
+
+Spec Files:	 0 passed, 1 failed, 1 total (100% completed) in 00:04:02  
+
+2026-12-25T16:03:18.368Z INFO @wdio/local-runner: Shutting down spawned worker
+2026-12-25T16:03:18.628Z INFO @wdio/local-runner: Waiting for 0 to shut down gracefully
+2026-12-25T16:03:18.628Z INFO @wdio/local-runner: shutting down
+2026-12-25T16:03:18.629Z INFO @wdio/cli:launcher: Run onComplete hook
+2026-12-25T16:03:18.629Z INFO @wdio/appium-service: Killing entire Appium tree
+2026-12-25T16:03:18.796Z INFO @wdio/appium-service: Process and its children successfully terminated
+
+E2E_EXIT_CODE=1

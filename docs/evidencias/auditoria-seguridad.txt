@@ -1,0 +1,16 @@
+Auditoría de dependencias ejecutada el 2026-12-19
+--------------------------------------------------
+npm audit: el endpoint de auditoría del registro devolvió 403 (política del
+registro en este entorno), por lo que la auditoría se ejecutó contra la base
+pública OSV (api.osv.dev) sobre las 1.577 entradas de package-lock.json.
+
+Resultado inicial: 17 avisos únicos en 7 paquetes
+(5 altos, 11 moderados, 1 bajo).
+- zod 3.25.76 (dependencia de ejecución): GHSA-mrhx-c7xc-m3w5, alto.
+  Acción: el proyecto usa zod 4.6.7; re-escaneo OSV sin avisos para zod;
+  Jest 26/26 y tsc sin errores.
+- glob, minimatch, basic-ftp, css-what, extract-zip y serialize-javascript
+  (16 avisos restantes: 4 altos, 11 moderados, 1 bajo): dependencias
+  transitivas de las herramientas de compilación y pruebas que corren en
+  Node en el computador de desarrollo; no viajan en el bundle de la app.
+  Quedan pendientes de actualización por sus paquetes padres.

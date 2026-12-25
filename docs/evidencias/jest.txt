@@ -1,0 +1,17 @@
+
+> eventgo-expo-examen@1.0.0 test
+> jest --runInBand
+
+PASS __tests__/calendarios.test.ts
+PASS __tests__/repositorio.test.ts
+PASS __tests__/notificaciones.test.ts
+PASS __tests__/premium.test.ts
+PASS __tests__/validacion.test.ts
+PASS __tests__/distancia.test.ts
+
+Test Suites: 6 passed, 6 total
+Tests:       26 passed, 26 total
+Snapshots:   0 total
+Time:        2.281 s, estimated 13 s
+Ran all test suites.
+TEST_EXIT:0

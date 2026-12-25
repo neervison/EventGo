@@ -1,0 +1,17 @@
+
+> eventgo-expo-examen@1.0.0 probar-mock
+> node tools/probar-mock.mjs
+
+Servidor mock levantado en http://127.0.0.1:4017
+OK   GET /events responde ok
+OK   GET /events trae los eventos sembrados — 3 eventos
+OK   Cada evento trae id, título, inicio y ubicación
+OK   POST attend sin sesión devuelve 401 SIN_SESION
+OK   POST /auth/login rechaza clave corta
+OK   POST /auth/login entrega token
+OK   POST attend con sesión registra la asistencia — asistentes 128 -> 129
+OK   La sincronización se refleja al volver a listar
+OK   POST /me/preferences guarda las preferencias
+OK   POST attend a un evento inexistente devuelve 404
+
+Contrato del cliente verificado contra el mock: todo OK.

@@ -1,0 +1,5 @@
+
+> eventgo-expo-examen@1.0.0 typecheck
+> tsc --noEmit
+
+TYPECHECK_EXIT:0

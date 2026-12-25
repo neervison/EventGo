@@ -1,0 +1,72 @@
+{
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.0",
+    "@tanstack/react-query": "^5.62.0",
+    "expo": "~58.1.4",
+    "expo-calendar": "~58.0.0",
+    "expo-camera": "~58.0.0",
+    "expo-constants": "~58.0.16",
+    "expo-haptics": "~58.0.0",
+    "expo-image-picker": "~58.0.0",
+    "expo-linking": "~58.0.17",
+    "expo-location": "~58.0.0",
+    "expo-notifications": "~58.1.12",
+    "expo-router": "~58.1.1",
+    "expo-secure-store": "~58.0.0",
+    "expo-sensors": "~58.0.0",
+    "expo-sharing": "~58.0.0",
+    "expo-sqlite": "~58.0.0",
+    "expo-task-manager": "~58.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-web": "^0.21.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@testing-library/react-native": "^14.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.2.0",
+    "@wdio/appium-service": "^9.0.0",
+    "@wdio/cli": "^9.0.0",
+    "@wdio/globals": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0",
+    "appium": "^4.1.0",
+    "appium-uiautomator2-driver": "^10.8.8",
+    "babel-preset-expo": "~58.0.0",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.17",
+    "react-test-renderer": "^19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/e2e/"
+    ]
+  },
+  "main": "expo-router/entry",
+  "name": "eventgo-expo-examen",
+  "private": true,
+  "scripts": {
+    "android": "expo run:android",
+    "e2e": "wdio run ./e2e/wdio.conf.ts",
+    "ios": "expo run:ios",
+    "start": "expo start",
+    "test": "jest",
+    "typecheck": "tsc --noEmit",
+    "web": "expo start --web",
+    "e2e:web": "expo export --platform web && playwright test --config e2e/web/playwright.config.ts",
+    "mock": "node tools/servidor-mock.mjs",
+    "probar-mock": "node tools/probar-mock.mjs",
+    "api": "node backend/servidor.mjs",
+    "probar-api": "node backend/probar-api.mjs"
+  },
+  "version": "1.0.0"
+}

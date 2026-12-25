@@ -1,0 +1,6 @@
+$ npm ci
+added 1504 packages in 32s
+
+$ npx expo export --platform web
+Web Bundled node_modules/expo-router/entry.js (1139 modules)
+Exported: dist

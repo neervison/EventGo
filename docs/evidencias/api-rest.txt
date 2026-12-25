@@ -1,0 +1,27 @@
+OK   el servidor levanta y responde /health
+OK   hay eventos semilla para listar — 3 eventos
+OK   registro crea la cuenta y devuelve token
+OK   registro con correo repetido se rechaza (409)
+OK   clave de menos de 8 caracteres se rechaza (400)
+OK   login con clave incorrecta se rechaza (401)
+OK   login correcto devuelve token
+OK   GET /me devuelve el usuario de la sesión
+OK   GET /me sin token se rechaza (401)
+OK   un token con firma falsa se rechaza (401)
+OK   GET /events lista eventos sin sesión
+OK   POST /events crea el evento (201)
+OK   evento con fin anterior al inicio se rechaza (400)
+OK   crear sin sesión se rechaza (401)
+OK   GET /events/:id devuelve el evento creado
+OK   PUT del dueño actualiza el evento
+OK   PUT de otro usuario se rechaza (403)
+OK   asistencia suma un asistente
+OK   la segunda asistencia del mismo usuario no suma de nuevo
+OK   asistir sin sesión se rechaza (401)
+OK   preferencias se guardan
+OK   preferencias se leen de vuelta
+OK   DELETE de otro usuario se rechaza (403)
+OK   DELETE del dueño elimina el evento
+OK   el evento eliminado ya no existe (404)
+
+API de EventGo verificada: 25/25 comprobaciones en verde

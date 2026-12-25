@@ -1,0 +1,5 @@
+$ npm run e2e:web
+Running 3 tests using 1 worker
+  3 passed (7.6s)
+
+Flujos: filtro Deporte con Enter; crear evento visible en Inicio; Premium demo habilita Destacados.

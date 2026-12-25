@@ -1,0 +1,11 @@
+$ POST /auth/register  {nombre, correo, clave}
+HTTP 201  {"ok": true, "datos": {"token": "eyJhbGciOiJIUzI1NiIsInR5…", "usuario": "neervison@eventgo.cl"}}
+
+$ POST /events  (Bearer)  crear evento
+HTTP 201  {"ok": true, "datos": {"id": "evt-8f6d19cefba6", "titulo": "Taller de fotografía urbana", "asistentes": 0}}
+
+$ POST /events/evt-8f6d19cefba6/attend  (Bearer)
+HTTP 200  {"ok": true, "datos": {"eventoId": "evt-8f6d19cefba6", "asistentes": 1, "yaAsistia": false}}
+
+$ GET /events  (público)
+HTTP 200  {"ok": true, "datos": ["Feria Tech 2026 · 128 asistentes", "Taller de fotografía urbana · 1 asistentes", "Taller UX para aplicaciones móviles · 42 asi
